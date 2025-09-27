@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Maria",
+      "email": "maria@abc.com",
+      "password": "maria12345",
+      "phoneNumber": 1234567890,
+      "address": "Bangalore, Karnataka"
+    },
+    {
+      "id": "2",
+      "name": "Meena",
+      "email": "meena@abc.com",
+      "password": "meena12345",
+      "phoneNumber": 1234567890,
+      "address": "Indore, MP"
+    },
+    {
+      "id": "08bb",
+      "name": "Aastha",
+      "email": "aastha@abc.com",
+      "password": "aastha12345",
+      "phoneNumber": "9182736451",
+      "address": "Vijaynagr, Indore"
+    },
+    {
+      "id": "a2d7",
+      "name": "Aryaa",
+      "email": "arya@abc.com",
+      "password": "arya123",
+      "phoneNumber": "1234567885",
+      "address": "Sagar"
+    },
+    {
+      "id": "ddce",
+      "name": "Ani",
+      "email": "Ani@abc.com",
+      "password": "ani123",
+      "phoneNumber": "1234567890",
+      "address": "Agra"
+    },
+    {
+      "id": "907e",
+      "name": "Abhi",
+      "email": "Abhi@abc.com",
+      "password": "abhi123",
+      "phoneNumber": "1234567890",
+      "address": "indore"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "1",
+      "hotelName": "Paradise Stay",
+      "city": "Bangalore",
+      "description": "A home tp relax at the city peel with all facilities",
+      "phoneNumber": 9090909090,
+      "address": "Electronic city, Bangalore, Karnataka",
+      "imageUrl": "1.jpg",
+      "amenities": "Swimming Pool, Self-Cooking Station, AC-Rooms",
+      "reviews": [
+        "great stay",
+        "perfect place\n"
+      ]
+    },
+    {
+      "id": "3",
+      "hotelName": "Hill Palace",
+      "city": "Chennai",
+      "description": "A home to relax at the hiils",
+      "phoneNumber": 9090909090,
+      "address": "R123/AXB, Chennai",
+      "imageUrl": "3.jpg",
+      "amenities": "Swimming Pool, Self-Cooking Station, AC-Rooms, Playgrounds, River-View",
+      "reviews": [
+        "Good Accomodation",
+        "Perfect Place",
+        "Happy vibes",
+        "Best view ",
+        "Chill Place"
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "startDate": "2025-09-18",
+      "endDate": "2025-09-29",
+      "noOfRooms": 1,
+      "noOfPersons": 2,
+      "hotelName": "Hotel A5",
+      "typeOfRoom": "Non-AC",
+      "hoteId": 2,
+      "userId": 2
+    },
+    {
+      "id": "2",
+      "startDate": "2021-09-22",
+      "endDate": "2021-09-27",
+      "noOfRooms": 2,
+      "noOfPersons": 4,
+      "hotelName": "Paradise Stay",
+      "typeOfRoom": "AC",
+      "hoteId": 1,
+      "userId": 1
+    },
+    {
+      "id": "fa51",
+      "startDate": "2025-09-18",
+      "endDate": "2025-09-20",
+      "noOfRooms": "1",
+      "noOfPersons": "1",
+      "typeOfRoom": "1",
+      "hotelId": "1"
+    },
+    {
+      "id": "8613",
+      "startDate": "2025-11-27",
+      "endDate": "2025-11-28",
+      "noOfRooms": "1",
+      "noOfPersons": "1",
+      "typeOfRoom": "suite",
+      "hotelId": "1",
+      "userId": "ddce"
+    }
+  ]
+}

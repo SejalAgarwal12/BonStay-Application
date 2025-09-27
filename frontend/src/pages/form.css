@@ -1,0 +1,41 @@
+.form-outerDiv{
+     height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat; */
+
+  /* THIS MAKES IT FIXED */
+  background-attachment: fixed;
+}
+.form-innerDiv{
+    background-color: rgb(224, 218, 218);
+    padding:15px;
+    width:30%
+}
+
+.form-heading {
+  font-family: cursive;
+  font-size: 28px;
+  color: #9f5412;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.form-label {
+  font-weight: bold;
+  color: #9f5412;
+  font-family: cursive;
+}
+
+.form-buttons {
+  background-color: #9f5412 !important;
+  border: none !important;
+  color: white !important;
+}
+
+.form-buttons:hover {
+  background-color: #bc7c48;
+}
